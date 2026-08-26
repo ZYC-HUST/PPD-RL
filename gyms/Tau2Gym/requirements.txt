@@ -1,0 +1,4 @@
+gymnasium
+numpy
+pyyaml
+tau2_bench==0.2.1

@@ -1,0 +1,40 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# ---------- 大数据集（不入库，见 README 说明如何获取/生成）----------
+# TravelGym 原始任务数据（191M，8 个大 JSON），体积过大不适合 Git
+gyms/TravelGym/travelgym/data/*.json
+
+# ---------- 训练/评测产物 ----------
+checkpoints/
+outputs/
+tensorboard_log/
+eval/outputs/
+
+# ---------- 不入库的本地文档（体积/私密，发布到公开仓库时剔除）----------
+markdown/
+*.log
+nohup.out
+curve.png
+
+# ---------- 模型权重 ----------
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# ---------- 环境/编辑器 ----------
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+*.swp
